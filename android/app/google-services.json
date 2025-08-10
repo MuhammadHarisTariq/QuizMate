@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "983537747207",
+    "project_id": "quizmate-e6a21",
+    "storage_bucket": "quizmate-e6a21.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:983537747207:android:fe1df3ae449cbca5b871a2",
+        "android_client_info": {
+          "package_name": "com.example.quiz_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHe_yfuuQB6GADgw81oTbn6Cmz2NWSaGw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
